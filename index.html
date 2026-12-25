@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width" initial-scale="1.8">
+        <title>Task 05</title>
+    </head>
+    <body>
+        <header>
+            <center>
+                <h1>Job Application Form</h1>
+            </center>
+        </header>
+        <main>
+            <form action="" method="">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="name">Full Name: </label>
+                    <input type="text" name="name" id="name" placeholder="Enter Your Full Name"><br><br>
+
+                    <label for="email">Email: </label>
+                    <input type="text" name="email" id="email" placeholder="Enter Your Email"><br><br>
+
+                    <label for="dob">Date of Birth</label>
+                    <input type="text" name="dob" id="dob"><br><br>
+
+                    <label for="gender">Gender</label>
+                    <input type="radio" name="gender" id="gender" value="male"><label>Male</label>
+                    <input type="radio" name="gender" id="gender" value="female"><label>Female</label>
+                    <input type="radio" name="gender" id="gender" value="other"><label>Others</label>
+                </fieldset><br><br>
+                <fieldset>
+                    <legend>Professional Information</legend>
+                    <label for="qualification">Qualification</label>
+                    <select name="qualification" id="qualification">
+                        <option value="select qualification">Select Qualification</option>
+                        <option value="btech">B-Tech</option>
+                        <option value="mtech">M-Tech</option>
+                        <option value="degree">Degree</option>
+                    </select><br><br>
+
+                    <label for="jobrole">Select job role</label>
+                    <select name="robrole" id="jobrole">
+                        <option value="fronend">Frontend Developer</option>
+                        <option value="backend">Backend Developer</option>
+                        <option value="data">Data Engineer</option>
+                    </select><br><br>
+
+                    <label for="skills">Skills</label>
+                    <input type="checkbox" name="skills" id="skills" value="html"><label>HTML</label>
+                    <input type="checkbox" name="skills" id="skills" value="css"><label>CSS</label>
+                    <input type="checkbox" name="skills" id="skills" value="js"><label>Javascript</label>
+                    <input type="checkbox" name="skills" id="skills" value="tailwind"><label>Tailwind CSS</label>
+                    <input type="checkbox" name="skills" id="skills" value="react"><label>React JS<label><br><br>
+                    
+                    <label for="yoe">Years Of Experience</label>
+                    <input type="text" name="yoe" id="yoe" placeholder="Enter Years Of Experience"><br><br>
+
+                    <label for="resume">Upload Resume</label>
+                    <input type="file" name="resume" id="resume" value="resume"><br><br>
+
+                    <label for="whyshouldwehire">Why Should we Hire You</label><br><br>
+                    <textarea name="whyshouldwehire" id="whyshouldwehire" placeholder="Write Your Answer" minlength="10" maxlength="30"></textarea><br><br>
+
+                    <input type="checkbox" name="confrim" id="confrim"><label for="confrim">I confirm that the information is correct.</label><br><br>
+
+                    <input type="submit" value="Apply Now">
+                    <input type="reset" value="Reset">
+                </fieldset>
+            </form>
+        </main>
+        <footer>
+            <center>
+                <p>Copyright © 2026 Tech Careers</p>
+            </center>
+        </footer>
+    </body>
+</html>
